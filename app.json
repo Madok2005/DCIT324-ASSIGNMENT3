@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "ShopEase",
+    "slug": "shopease-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#F5A623"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F5A623"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
